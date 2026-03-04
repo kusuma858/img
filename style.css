@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e6e6e6;
+    margin: 0;
+    padding: 40px;
+}
+
+.main-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.form-box {
+    width: 45%;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.form-group label {
+    width: 120px;
+}
+
+.form-group span {
+    color: red;
+}
+
+input,
+textarea {
+    width: 250px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+button {
+    margin-left: 120px;
+    padding: 6px 12px;
+    border: 1px solid #aaa;
+    background-color: #f2f2f2;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+button:hover {
+    background-color: #ddd;
+}
